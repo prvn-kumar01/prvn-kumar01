@@ -1,14 +1,17 @@
-<h1 align="left">Hey 👋 What's up?</h1>
-
-###
-
-<h2 align="left">I'm , Praveen kumar</h2>
-
-###
-
-<h4 align="left">"AI & ML Engineer | Passionate about LLMs, Agentic AI, and end-to-end ML systems.
-I build things that learn, reason, and ship to production.
-Open to research collabs and interesting problems."</h4>
+<h1 align="center">Hi, I'm Praveen Kumar 👋</h1>
+ 
+<h3 align="center">AI/ML Engineer · GenAI & Agentic AI · Full Stack Developer</h3>
+ 
+<p align="center">
+  I build systems that learn, reason, and ship to production.<br/>
+  B.Tech CS @ Central University of Haryana · Open to internships, full-time roles, and research collabs.
+</p>
+ 
+<p align="center">
+  <a href="https://prvnkumar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-prvnkumar.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/praveen-kumar211"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:praveenthakur180109@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ###
 
